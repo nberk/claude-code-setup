@@ -1,8 +1,7 @@
 # claude-code-setup
 
-My opinionated Claude Code configuration. Commands, skills, CLAUDE.md, and plugin recommendations from a lawyer/developer who uses Claude Code daily for full-stack development.
+Commands, skills, CLAUDE.md instructions, and plugin recommendations that I find useful for Claude Code. I use Claude Code daily for full-stack development and writing, and this is how I have it set up.
 
-This isn't an encyclopedic reference or a curated link list. It's my actual setup: what I use, how it's configured, and why. Think of it as a dotfiles repo for Claude Code.
 
 ## What's here
 
