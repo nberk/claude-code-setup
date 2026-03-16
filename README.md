@@ -14,6 +14,7 @@ Commands, skills, CLAUDE.md instructions, and plugin recommendations that I find
 | [`commands/analyze-history.md`](commands/analyze-history.md) | Mine conversation history for CLAUDE.md improvements | `/analyze-history` periodically |
 | [`skills/writing-collaborator/`](skills/writing-collaborator/SKILL.md) | Writing collaboration skill | Activates on writing tasks |
 | [`claude-md/global-claude-md.md`](claude-md/global-claude-md.md) | My global `CLAUDE.md` | Place at `~/.claude/CLAUDE.md` |
+| [`CLAUDE.md`](CLAUDE.md) | Project-level CLAUDE.md for this repo | Working example of a non-code project CLAUDE.md |
 | [`plugins.md`](plugins.md) | Plugin recommendations | Reference guide |
 
 ## Installing
